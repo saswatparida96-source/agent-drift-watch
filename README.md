@@ -13,13 +13,7 @@
   &nbsp;
   <img src="assets/mac-coming-soon.svg" height="72" alt="Mac: coming soon">
 </p>
-
-
-
-https://github.com/user-attachments/assets/4dd0a264-9e00-4730-a2d3-beacbe476ba9
-
-
-
+https://github.com/user-attachments/assets/df361398-c4ef-4888-9839-54f17d0f37a8
 <p align="center">
   🔒 Your conversations stay on your laptop &nbsp;·&nbsp; 🔑 Your keys never reach us &nbsp;·&nbsp; ✋ You decide when to pause or stop
 </p>
