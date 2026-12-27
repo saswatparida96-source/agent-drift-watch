@@ -68,7 +68,10 @@
     </td>
     <td>
       <b>1.</b> Scan the code with your camera<br>
-      <b>2.</b> Tap <b>Share → Add to Home Screen</b><br>
+      <b>2.</b> Add to Home Screen:<br>
+      &nbsp;&nbsp;&nbsp;Safari: <b>••• → Share → View More</b><br>
+      &nbsp;&nbsp;&nbsp;Chrome: <b>Share</b> (top right) <b>→ View More</b><br>
+      &nbsp;&nbsp;&nbsp;then scroll down to <b>Add to Home Screen</b><br>
       <b>3.</b> Open <b>Agent Drift</b>, type the code, turn on alerts 🔔
     </td>
   </tr>
